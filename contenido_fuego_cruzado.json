@@ -1,12 +1,230 @@
 [
-  { "texto": "Si esto fuera un reality, ¿a quién echa la producción primero por generar el drama más aburrido?" },
-  { "texto": "¿A quién de la mesa reemplaza la IA primero sin que nadie note la diferencia?" },
-  { "texto": "Si tuviéramos que ponerle el genio maligno de una peli Disney a alguien de acá, ¿a quién le queda perfecto el papel?" },
-  { "texto": "¿Quién de la mesa está haciendo 'aura farming' ahora mismo sin que el resto se dé cuenta?" },
-  { "texto": "Si el grupo tuviera un CEO, ¿quién se autoproclamaría sin que nadie lo haya votado?" },
-  { "texto": "¿A quién de acá le creés más un feed perfecto de Instagram con una vida real bastante distinta?" },
-  { "texto": "Si furamos personajes de una serie de crimen real, ¿quién sería el sospechoso principal del primer episodio?" },
-  { "texto": "¿Quién de la mesa tiene más pinta de mandar indirectas en las Stories y jurar que 'no es por nadie'?" },
-  { "texto": "¿A quién le creés capaz de ghostear a alguien y no sentir ni un poquito de culpa?" },
-  { "texto": "Si tuviéramos que elegir a alguien para un octavo grado de venganza silenciosa, ¿quién gana por lejos?" }
+  {
+    "texto": "Si esto fuera un reality, ¿a quién echa la producción primero por generar el drama más aburrido?"
+  },
+  {
+    "texto": "¿A quién de la mesa reemplaza la IA primero sin que nadie note la diferencia?"
+  },
+  {
+    "texto": "Si tuviéramos que ponerle el genio maligno de una peli Disney a alguien de acá, ¿a quién le queda perfecto el papel?"
+  },
+  {
+    "texto": "¿Quién de la mesa está haciendo 'aura farming' ahora mismo sin que el resto se dé cuenta?"
+  },
+  {
+    "texto": "Si el grupo tuviera un CEO, ¿quién se autoproclamaría sin que nadie lo haya votado?"
+  },
+  {
+    "texto": "¿A quién de acá le creés más un feed perfecto de Instagram con una vida real bastante distinta?"
+  },
+  {
+    "texto": "Si furamos personajes de una serie de crimen real, ¿quién sería el sospechoso principal del primer episodio?"
+  },
+  {
+    "texto": "¿Quién de la mesa tiene más pinta de mandar indirectas en las Stories y jurar que 'no es por nadie'?"
+  },
+  {
+    "texto": "¿A quién le creés capaz de ghostear a alguien y no sentir ni un poquito de culpa?"
+  },
+  {
+    "texto": "Si tuviéramos que elegir a alguien para un octavo grado de venganza silenciosa, ¿quién gana por lejos?"
+  },
+  {
+    "texto": "¿Quién de la mesa deja el visto en WhatsApp y después se hace el distraído en persona?"
+  },
+  {
+    "texto": "Si hubiera que adivinar quién \"se olvidó la billetera\" a la hora de pagar, ¿quién es el primer sospechoso?"
+  },
+  {
+    "texto": "¿Quién llegaría tarde a su propio casamiento y le echaría la culpa al tránsito?"
+  },
+  {
+    "texto": "¿Quién de acá tiene más historias de \"no sé qué pasó anoche\" que recuerdos reales?"
+  },
+  {
+    "texto": "¿A quién le dejarías organizar un viaje grupal y te arrepentirías recién en el aeropuerto?"
+  },
+  {
+    "texto": "¿Quién tarda más en elegir una foto de perfil para que parezca que no se esforzó nada?"
+  },
+  {
+    "texto": "¿Quién sería el primero en contar un chisme con un \"pero no digas que te lo dije yo\"?"
+  },
+  {
+    "texto": "¿A quién le creés capaz de inventarse una pareja falsa para zafar de una cita?"
+  },
+  {
+    "texto": "¿Quién dice \"ya salgo\" cuando todavía ni se bañó?"
+  },
+  {
+    "texto": "¿Quién de la mesa sobreviviría menos de una hora sin celular?"
+  },
+  {
+    "texto": "¿Quién tiene más cuentas truchas de Instagram de las que admitiría bajo juramento?"
+  },
+  {
+    "texto": "¿Quién es capaz de hacer un asado y hablar tres horas de cómo lo hizo?"
+  },
+  {
+    "texto": "¿Quién se pelea con el árbitro desde el sillón como si lo escuchara?"
+  },
+  {
+    "texto": "¿Quién tiene más cara de pedir plata prestada y \"devolverla cuando pueda\"?"
+  },
+  {
+    "texto": "¿Quién se va de las fiestas sin despedirse y ya es famoso por eso?"
+  },
+  {
+    "texto": "¿Quién se pasaría una semana sin hablarte por un malentendido y nunca te diría por qué?"
+  },
+  {
+    "texto": "¿Quién tiene el historial de búsqueda más sospechoso de la mesa?"
+  },
+  {
+    "texto": "¿A quién se le escaparía un secreto en una videollamada con el micrófono abierto?"
+  },
+  {
+    "texto": "¿Quién terminaría en un programa de \"personas con vidas extrañas\"?"
+  },
+  {
+    "texto": "¿Quién aguanta menos el alcohol y se pone filosófico a la segunda copa?"
+  },
+  {
+    "texto": "Si esto fuera una despedida de soltero, ¿quién hace de villano de la peli?"
+  },
+  {
+    "texto": "¿Quién discute con el GPS y encima pierde?"
+  },
+  {
+    "texto": "¿Quién se come el último pedazo de pizza fingiendo que \"ya no iba a comer más\"?"
+  },
+  {
+    "texto": "¿Quién se iría del grupo de WhatsApp después de una discusión... y volvería a los cinco minutos?"
+  },
+  {
+    "texto": "¿Quién tiene más pinta de haber sido un nene insoportable?"
+  },
+  {
+    "texto": "¿Quién llevaría un tupper a un casamiento y no tendría vergüenza?"
+  },
+  {
+    "texto": "¿A quién le sacás un secreto con una sola mirada?"
+  },
+  {
+    "texto": "¿Quién tendría la peor reacción si le dicen \"tenemos que hablar\"?"
+  },
+  {
+    "texto": "¿Quién cree que sabe de todo después de ver un video de dos minutos?"
+  },
+  {
+    "texto": "¿Quién ya está pensando la excusa para irse mientras todavía está llegando?"
+  },
+  {
+    "texto": "¿Quién mandaría un audio de siete minutos para decir algo que entraba en dos palabras?"
+  },
+  {
+    "texto": "¿Quién traicionaría al grupo por un asado gratis?"
+  },
+  {
+    "texto": "¿Quién se cree más gracioso de lo que realmente es?"
+  },
+  {
+    "texto": "¿Quién sería el primero en llorar en una película de Disney (y negarlo)?"
+  },
+  {
+    "texto": "¿Quién se pelearía por el último alfajor?"
+  },
+  {
+    "texto": "¿Quién entró a la facultad, a un gimnasio y a un curso de inglés este año y no terminó ninguno?"
+  },
+  {
+    "texto": "¿Quién ya compró algo online esta semana que no necesitaba?"
+  },
+  {
+    "texto": "¿Quién grabaría una historia de Instagram en medio de un momento súper emotivo?"
+  },
+  {
+    "texto": "¿Quién tiene más chances de quedarse dormido en medio de una reunión importante?"
+  },
+  {
+    "texto": "¿Quién manda mensajes a las 3 de la mañana y se arrepiente a las 9?"
+  },
+  {
+    "texto": "¿Quién se quedaría con el perro o el gato de un amigo \"para siempre\"?"
+  },
+  {
+    "texto": "¿Quién postea la \"rutina de las 5 AM\" sin levantarse nunca a las 5?"
+  },
+  {
+    "texto": "¿Quién de acá ya se tiró un lance, escuchó un \"te quiero como amigo\" y lo sigue negando?"
+  },
+  {
+    "texto": "¿Quién en una reunión familiar sería el que menciona justo el tema que nadie quería tocar?"
+  },
+  {
+    "texto": "¿A quién le prestarías el auto con los ojos cerrados y después te arrepentirías?"
+  },
+  {
+    "texto": "¿Quién es el que siempre dice \"vamos a juntarnos\" y jamás propone fecha?"
+  },
+  {
+    "texto": "¿Quién podría vender hielo en la Antártida y quedarse con la comisión?"
+  },
+  {
+    "texto": "¿Quién sería el más dramático si se le rompe el celular en medio de la salida?"
+  },
+  {
+    "texto": "¿Quién pone \"ok\" en el chat y en realidad está más enojado que nunca?"
+  },
+  {
+    "texto": "¿Quién tiene más probabilidades de terminar casándose en Las Vegas por una apuesta?"
+  },
+  {
+    "texto": "¿Quién de acá creés que tuvo algo con alguien de la mesa y nunca lo contó?",
+    "solo": [
+      "mixto"
+    ]
+  },
+  {
+    "texto": "¿A quién de la mesa creés que le tiene ganas alguien más del grupo y no se anima a decirlo?",
+    "solo": [
+      "mixto"
+    ]
+  },
+  {
+    "texto": "¿Quién de la mesa es capaz de enamorarse de su mejor amigo o amiga y no decir nada durante años?",
+    "solo": [
+      "mixto"
+    ]
+  },
+  {
+    "texto": "¿Quién es el más coqueto del grupo y todavía jura que \"no estaba coqueteando\"?",
+    "solo": [
+      "mixto"
+    ]
+  },
+  {
+    "texto": "¿Quién tiene más chances de terminar en pareja con alguien de esta mesa?",
+    "solo": [
+      "mixto"
+    ]
+  },
+  {
+    "texto": "¿Con quién de acá te irías de viaje romántico sin pensarlo dos veces?",
+    "solo": [
+      "mixto"
+    ]
+  },
+  {
+    "texto": "¿Quién de la mesa le hace ojitos a alguien del grupo con la excusa de \"somos amigos\"?",
+    "solo": [
+      "mixto"
+    ]
+  },
+  {
+    "texto": "¿Quién de la mesa se anima a mandar el mensaje \"hola, ¿qué hacés?\" a las 2 de la mañana?",
+    "solo": [
+      "mixto"
+    ]
+  }
 ]

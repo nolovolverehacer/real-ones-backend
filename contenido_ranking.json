@@ -46,5 +46,113 @@
     "instruccion": "Ordená quién es más capaz de sorprenderte con algo que nadie vio venir.",
     "etiqueta_1": "Caja de sorpresas",
     "etiqueta_ultima": "100% predecible"
+  },
+  {
+    "titulo": "Ranking de Celos",
+    "instruccion": "Ordená quién se pone más celoso/a cuando un amigo recibe más atención que él/ella.",
+    "etiqueta_1": "Celos nivel experto",
+    "etiqueta_ultima": "Cero celos"
+  },
+  {
+    "titulo": "Ranking de Chusmerío",
+    "instruccion": "Ordená quién se entera primero de todos los chismes del grupo.",
+    "etiqueta_1": "Sabe todo antes que nadie",
+    "etiqueta_ultima": "Se entera por Wikipedia"
+  },
+  {
+    "titulo": "Ranking de Impuntualidad",
+    "instruccion": "Ordená quién llega más tarde a las juntadas. 1 = ya llega cuando se sirve el postre.",
+    "etiqueta_1": "Llega con el postre",
+    "etiqueta_ultima": "Siempre puntual"
+  },
+  {
+    "titulo": "Ranking de Agarrado",
+    "instruccion": "Ordená quién es más agarrado con la plata a la hora de pagar.",
+    "etiqueta_1": "Agarrado oficial",
+    "etiqueta_ultima": "Generoso total"
+  },
+  {
+    "titulo": "Ranking de Resaca",
+    "instruccion": "Ordená quién la pasa peor al día siguiente de una salida.",
+    "etiqueta_1": "Fuera de combate",
+    "etiqueta_ultima": "Se levanta como nuevo"
+  },
+  {
+    "titulo": "Ranking de Fantasma",
+    "instruccion": "Ordená quién desaparece más tiempo del grupo y reaparece como si nada.",
+    "etiqueta_1": "Maestro del ghosting",
+    "etiqueta_ultima": "Siempre presente"
+  },
+  {
+    "titulo": "Ranking de Fiestero",
+    "instruccion": "Ordená quién es el último en irse de cualquier fiesta.",
+    "etiqueta_1": "Cierra el boliche",
+    "etiqueta_ultima": "Se va antes del brindis"
+  },
+  {
+    "titulo": "Ranking de Audios",
+    "instruccion": "Ordená quién manda los audios más largos de WhatsApp.",
+    "etiqueta_1": "Podcast de 8 minutos",
+    "etiqueta_ultima": "Solo texto, gracias"
+  },
+  {
+    "titulo": "Ranking de Cringe",
+    "instruccion": "Ordená quién acumula más momentos cringe a lo largo de su vida.",
+    "etiqueta_1": "Antología del cringe",
+    "etiqueta_ultima": "Cero vergüenza ajena"
+  },
+  {
+    "titulo": "Ranking de Sinceridad Brutal",
+    "instruccion": "Ordená quién dice las verdades más incómodas sin filtro.",
+    "etiqueta_1": "Sin filtro",
+    "etiqueta_ultima": "Diplomático total"
+  },
+  {
+    "titulo": "Ranking de Supervivencia",
+    "instruccion": "Ordená quién sobreviviría más tiempo en una isla desierta.",
+    "etiqueta_1": "Sobrevive solo",
+    "etiqueta_ultima": "Es el primero en caer"
+  },
+  {
+    "titulo": "Ranking de Fama",
+    "instruccion": "Ordená quién tiene más chances de hacerse viral (para bien o para mal).",
+    "etiqueta_1": "Viral asegurado",
+    "etiqueta_ultima": "Anónimo para siempre"
+  },
+  {
+    "titulo": "Ranking de Mentirita",
+    "instruccion": "Ordená quién dice más mentiras piadosas por semana.",
+    "etiqueta_1": "Mentiroso serial",
+    "etiqueta_ultima": "Honestidad pura"
+  },
+  {
+    "titulo": "Ranking de Vanidad",
+    "instruccion": "Ordená quién se mira más en cualquier superficie que refleje.",
+    "etiqueta_1": "Espejo con patas",
+    "etiqueta_ultima": "Ni sabe cómo está peinado"
+  },
+  {
+    "titulo": "Ranking de Compañero de Viaje",
+    "instruccion": "Ordená con quién irías de viaje sin dudarlo. 1 = el mejor compañero, el último = ni loco.",
+    "etiqueta_1": "Viaje asegurado",
+    "etiqueta_ultima": "Viaja solo, gracias"
+  },
+  {
+    "titulo": "Ranking de Rencor",
+    "instruccion": "Ordená quién guarda rencor por más tiempo.",
+    "etiqueta_1": "Rencor con memoria de elefante",
+    "etiqueta_ultima": "Perdona y olvida"
+  },
+  {
+    "titulo": "Ranking de Memoria Selectiva",
+    "instruccion": "Ordená quién se olvida justo de lo que le conviene olvidar.",
+    "etiqueta_1": "Amnesia conveniente",
+    "etiqueta_ultima": "Memoria de archivo"
+  },
+  {
+    "titulo": "Ranking de Pasivo-Agresivo",
+    "instruccion": "Ordená quién tira las indirectas más finas del grupo.",
+    "etiqueta_1": "Indirecta con moño",
+    "etiqueta_ultima": "Dice todo de frente"
   }
 ]

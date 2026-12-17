@@ -39,15 +39,19 @@ function mezclarArreglo(array) {
 
 // Elige un contenido al azar sin repetir dentro de la partida. Si ya se usó
 // todo el pool, reinicia la lista de usados (para partidas muy largas).
-function elegirContenido(pool, usados) {
-  let disponibles = pool.filter((_, i) => !usados.includes(i));
+// Los contenidos pueden traer "solo": ["mixto"] para limitarse a ciertos grupos
+// (por ejemplo, las preguntas románticas solo aparecen en grupos mixtos).
+function elegirContenido(pool, usados, composicion) {
+  const aplica = (item) => !item.solo || !composicion || item.solo.includes(composicion);
+  let disponibles = pool.filter((item, i) => !usados.includes(i) && aplica(item));
   if (disponibles.length === 0) {
     usados.length = 0;
-    disponibles = pool;
+    disponibles = pool.filter(aplica);
   }
-  const indiceReal = pool.indexOf(disponibles[Math.floor(Math.random() * disponibles.length)]);
+  const elegido = disponibles[Math.floor(Math.random() * disponibles.length)];
+  const indiceReal = pool.indexOf(elegido);
   usados.push(indiceReal);
-  return pool[indiceReal];
+  return elegido;
 }
 
 function contarJugadoresConectados(sala) {
@@ -239,7 +243,7 @@ io.on('connection', (socket) => {
 
   function enviarRondaFC(codigoSala) {
     const sala = salas[codigoSala];
-    const pregunta = elegirContenido(CONTENIDO_FC, sala.usadosFC);
+    const pregunta = elegirContenido(CONTENIDO_FC, sala.usadosFC, sala.composicion);
     const conectados = contarJugadoresConectados(sala);
 
     io.to(codigoSala).emit('nueva_ronda', {
@@ -312,7 +316,7 @@ io.on('connection', (socket) => {
 
   function enviarRondaRanking(codigoSala) {
     const sala = salas[codigoSala];
-    const pregunta = elegirContenido(CONTENIDO_RANKING, sala.usadosRanking);
+    const pregunta = elegirContenido(CONTENIDO_RANKING, sala.usadosRanking, sala.composicion);
     const conectados = contarJugadoresConectados(sala);
 
     io.to(codigoSala).emit('nueva_ronda', {
@@ -378,7 +382,7 @@ io.on('connection', (socket) => {
 
   function enviarRondaQueHaria(codigoSala) {
     const sala = salas[codigoSala];
-    const pregunta = elegirContenido(CONTENIDO_QUE_HARIA, sala.usadosQueHaria);
+    const pregunta = elegirContenido(CONTENIDO_QUE_HARIA, sala.usadosQueHaria, sala.composicion);
     const conectados = contarJugadoresConectados(sala);
 
     sala.preguntaQueHariaActual = pregunta;
@@ -555,6 +559,11 @@ io.on('connection', (socket) => {
     const rolesOrdenados = [...PERFILES.roles].sort((a, b) => b.umbral_minimo_pct - a.umbral_minimo_pct);
     const alineacionOrdenada = [...PERFILES.alineacion].sort((a, b) => b.umbral_minimo_pct - a.umbral_minimo_pct);
 
+    const promedio = (campo) => sala.jugadores.reduce((acc, jj) => acc + jj[campo], 0) / Math.max(sala.jugadores.length, 1);
+    const mediaFC = promedio('puntosDescaroFC');
+    const mediaRanking = promedio('puntosDescaroRanking');
+    const mediaQueHaria = promedio('puntosDescaroQueHaria');
+
     const resultados = sala.jugadores.map(j => {
       const puntosDescaroTotal = j.puntosDescaroFC + j.puntosDescaroRanking + j.puntosDescaroQueHaria;
       const pctDescaro = (puntosDescaroTotal / maxTotal) * 100;
@@ -563,10 +572,20 @@ io.on('connection', (socket) => {
       const pctAlineacion = j.votosTotales > 0 ? (j.votosCoincidentes / j.votosTotales) * 100 : 0;
       const alineacion = alineacionOrdenada.find(a => pctAlineacion >= a.umbral_minimo_pct) || alineacionOrdenada[alineacionOrdenada.length - 1];
 
-      let mecanicaId = 'FC';
-      let mecanicaMax = j.puntosDescaroFC;
-      if (j.puntosDescaroRanking > mecanicaMax) { mecanicaMax = j.puntosDescaroRanking; mecanicaId = 'RANKING'; }
-      if (j.puntosDescaroQueHaria > mecanicaMax) { mecanicaMax = j.puntosDescaroQueHaria; mecanicaId = 'QUE_HARIA'; }
+      // La mecánica dominante es aquella en la que más te despegaste del promedio
+      // del grupo, medido contra el máximo posible de cada una. Así cada tipo de
+      // ronda tiene chances parejas (el ranking reparte más puntos y es más estable).
+      const desvio = (valor, media, max) => (max > 0 ? (valor - media) / max : 0);
+      const proporciones = [
+        { id: 'FC', valor: desvio(j.puntosDescaroFC, mediaFC, maxFC) },
+        { id: 'RANKING', valor: desvio(j.puntosDescaroRanking, mediaRanking, maxRanking) },
+        { id: 'QUE_HARIA', valor: desvio(j.puntosDescaroQueHaria, mediaQueHaria, maxQueHaria) }
+      ];
+      let mecanicaId = proporciones[0].id;
+      let mejor = proporciones[0].valor;
+      for (const p of proporciones) {
+        if (p.valor > mejor) { mejor = p.valor; mecanicaId = p.id; }
+      }
       const mecanica = PERFILES.mecanica_dominante.find(m => m.id === mecanicaId);
 
       const signo = PERFILES.signos.find(s => s.id === j.avatarSigno);

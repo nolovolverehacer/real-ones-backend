@@ -2,73 +2,826 @@
   {
     "texto": "¿Cuántas veces creés que {nombre} revisó el Instagram de un ex esta semana?",
     "opciones": [
-      { "letra": "A", "texto": "Nunca, ya pasó de página", "severidad": 0 },
-      { "letra": "B", "texto": "Una vez, sin querer", "severidad": 3 },
-      { "letra": "C", "texto": "Varias veces, con cuenta trucha incluida", "severidad": 6 },
-      { "letra": "D", "texto": "Tiene una carpeta con capturas organizadas por fecha", "severidad": 10 }
+      {
+        "letra": "A",
+        "texto": "Nunca, ya pasó de página",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Una vez, sin querer",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Varias veces, con cuenta trucha incluida",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Tiene una carpeta con capturas organizadas por fecha",
+        "severidad": 10
+      }
     ]
   },
   {
     "texto": "Si {nombre} tuviera que inventar una excusa para no ir a un cumpleaños, ¿qué tan elaborada sería?",
     "opciones": [
-      { "letra": "A", "texto": "\"Estoy cansado\", así, sin vueltas", "severidad": 0 },
-      { "letra": "B", "texto": "Un compromiso laboral inventado en el momento", "severidad": 3 },
-      { "letra": "C", "texto": "Se hace el enfermo con lujo de detalle y síntomas", "severidad": 6 },
-      { "letra": "D", "texto": "Arma una escenografía completa con pruebas falsas", "severidad": 10 }
+      {
+        "letra": "A",
+        "texto": "\"Estoy cansado\", así, sin vueltas",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Un compromiso laboral inventado en el momento",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Se hace el enfermo con lujo de detalle y síntomas",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Arma una escenografía completa con pruebas falsas",
+        "severidad": 10
+      }
     ]
   },
   {
     "texto": "¿Qué tan capaz es {nombre} de hablar mal de vos apenas te das vuelta?",
     "opciones": [
-      { "letra": "A", "texto": "Jamás, es de fierro", "severidad": 0 },
-      { "letra": "B", "texto": "Un comentario suelto, sin mala intención", "severidad": 3 },
-      { "letra": "C", "texto": "Tiene un ranking armado de tus peores momentos", "severidad": 6 },
-      { "letra": "D", "texto": "Tiene un grupo de WhatsApp paralelo solo para eso", "severidad": 10 }
+      {
+        "letra": "A",
+        "texto": "Jamás, es de fierro",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Un comentario suelto, sin mala intención",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Tiene un ranking armado de tus peores momentos",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Tiene un grupo de WhatsApp paralelo solo para eso",
+        "severidad": 10
+      }
     ]
   },
   {
     "texto": "¿Cuánto tardaría {nombre} en reemplazarte si te mudás a otro país mañana?",
     "opciones": [
-      { "letra": "A", "texto": "Nunca, sos irremplazable para esa persona", "severidad": 0 },
-      { "letra": "B", "texto": "Un par de meses de duelo real", "severidad": 3 },
-      { "letra": "C", "texto": "Antes de que llegues al aeropuerto ya tiene reemplazo", "severidad": 6 },
-      { "letra": "D", "texto": "Ya tiene a alguien en carpeta hace rato, por las dudas", "severidad": 10 }
+      {
+        "letra": "A",
+        "texto": "Nunca, sos irremplazable para esa persona",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Un par de meses de duelo real",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Antes de que llegues al aeropuerto ya tiene reemplazo",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Ya tiene a alguien en carpeta hace rato, por las dudas",
+        "severidad": 10
+      }
     ]
   },
   {
     "texto": "Si {nombre} encontrara plata en la calle y nadie lo vio, ¿qué haría?",
     "opciones": [
-      { "letra": "A", "texto": "Trata de devolverla a como dé lugar", "severidad": 0 },
-      { "letra": "B", "texto": "Se la queda, pero le queda la conciencia sucia una semana", "severidad": 3 },
-      { "letra": "C", "texto": "Se la queda y se compra algo, para calmar la culpa", "severidad": 6 },
-      { "letra": "D", "texto": "Se la queda y encima cuenta la anécdota como si fuera gracioso", "severidad": 10 }
+      {
+        "letra": "A",
+        "texto": "Trata de devolverla a como dé lugar",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Se la queda, pero le queda la conciencia sucia una semana",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Se la queda y se compra algo, para calmar la culpa",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Se la queda y encima cuenta la anécdota como si fuera gracioso",
+        "severidad": 10
+      }
     ]
   },
   {
     "texto": "¿Qué tan capaz es {nombre} de mentirle a la cara a su pareja sobre dónde estuvo anoche?",
     "opciones": [
-      { "letra": "A", "texto": "No sabe mentir, se le nota todo", "severidad": 0 },
-      { "letra": "B", "texto": "Suaviza la verdad, pero no inventa nada nuevo", "severidad": 3 },
-      { "letra": "C", "texto": "Arma una versión bastante distinta a la real", "severidad": 6 },
-      { "letra": "D", "texto": "Tiene coartadas preparadas de antemano, por si acaso", "severidad": 10 }
+      {
+        "letra": "A",
+        "texto": "No sabe mentir, se le nota todo",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Suaviza la verdad, pero no inventa nada nuevo",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Arma una versión bastante distinta a la real",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Tiene coartadas preparadas de antemano, por si acaso",
+        "severidad": 10
+      }
     ]
   },
   {
     "texto": "¿Qué tan lejos llegaría {nombre} con tal de tener razón en una discusión?",
     "opciones": [
-      { "letra": "A", "texto": "Reconoce cuando pierde, sin drama", "severidad": 0 },
-      { "letra": "B", "texto": "Insiste un rato de más, pero afloja", "severidad": 3 },
-      { "letra": "C", "texto": "Saca capturas de conversaciones viejas para ganar", "severidad": 6 },
-      { "letra": "D", "texto": "Convoca testigos y arma una presentación con pruebas", "severidad": 10 }
+      {
+        "letra": "A",
+        "texto": "Reconoce cuando pierde, sin drama",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Insiste un rato de más, pero afloja",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Saca capturas de conversaciones viejas para ganar",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Convoca testigos y arma una presentación con pruebas",
+        "severidad": 10
+      }
     ]
   },
   {
     "texto": "¿Qué tan capaz es {nombre} de fingir que le interesa lo que le estás contando?",
     "opciones": [
-      { "letra": "A", "texto": "Si no le interesa, te lo dice de una", "severidad": 0 },
-      { "letra": "B", "texto": "Asiente de más, pero se le nota un poco", "severidad": 3 },
-      { "letra": "C", "texto": "Actúa tan bien que nunca te diste cuenta", "severidad": 6 },
-      { "letra": "D", "texto": "Hace preguntas de seguimiento sin haber escuchado nada", "severidad": 10 }
+      {
+        "letra": "A",
+        "texto": "Si no le interesa, te lo dice de una",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Asiente de más, pero se le nota un poco",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Actúa tan bien que nunca te diste cuenta",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Hace preguntas de seguimiento sin haber escuchado nada",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué tan probable es que {nombre} le escriba a un ex a las 3 de la mañana?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Jamás, tiene dignidad",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Lo piensa y lo borra",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Lo manda y se arrepiente al toque",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Ya lo hizo esta semana y tiene captura del visto",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "Si {nombre} se encuentra una billetera con plata, ¿qué hace?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Busca al dueño ese mismo día",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "La devuelve y lo cuenta diez veces",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Se queda con \"una propina\"",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Dice que no vio nada y se pide un asado",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Cómo reacciona {nombre} cuando le toca pagar la cuenta de todos?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Paga y no dice nada",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Paga pero se lo recuerda a todos por meses",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Pide dividir todo con la calculadora",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Desaparece en el baño durante 40 minutos",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué haría {nombre} si descubre que sus amigos armaron un grupo sin él/ella?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Ni se entera ni le importa",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Se ofende un día y se le pasa",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Arma un grupo propio con un nombre más gracioso",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Pide explicaciones con un audio de 8 minutos",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué tan capaz es {nombre} de fingir que le gusta un regalo horrible?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Lo agradece de corazón, es un santo",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Sonríe y después lo regala",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Lo regala en el próximo cumpleaños, a alguien del mismo grupo",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Lo publica en Marketplace antes de que te vayas",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué hace {nombre} cuando un amigo le cuenta un secreto?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Lo guarda como una tumba",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Se lo cuenta solo a una persona",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Lo suelta con un \"no digas que fui yo\"",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Todo el barrio lo sabía antes de que termine de contarlo",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué haría {nombre} si rompe algo en la casa de un amigo?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Avisa y pide perdón",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Lo acomoda y reza para que no se note",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Le echa la culpa al perro (aunque no haya perro)",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Nunca más vuelve a esa casa",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Cómo es {nombre} en un grupo de WhatsApp?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Ni habla, solo lee",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Responde con stickers",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Manda audios de cinco minutos con tono de podcast",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Opina, discute, borra el mensaje y vuelve a opinar",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "Si {nombre} gana la lotería, ¿qué hace primero?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se lo cuenta a todos y los invita",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Se lo guarda, pero ayuda a la familia",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Cambia de número y de cuenta bancaria",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Desaparece a Dubai sin avisarle a nadie",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué tan capaz es {nombre} de decir \"ya estoy llegando\" estando todavía en la cama?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Jamás, siempre es puntual",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Lo dice estando a 20 minutos",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Lo dice y recién se está bañando",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Lo dice y el despertador recién suena",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué haría {nombre} si lo/la descubren hablando mal de alguien?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se disculpa en el momento",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Se hace el que no dijo nada",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Cambia de tema como si nada",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Lo niega con una convicción digna de un Oscar",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Cómo se las rebusca {nombre} para no cocinar en un asado grupal?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se ofrece para todo",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Trae el hielo y se declara agotado",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Se \"encarga de la música\" toda la noche",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Llega justo cuando se sirve la carne",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "Si {nombre} se cruza a su ex en un casamiento, ¿qué hace?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Lo saluda con total madurez",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Lo saluda y se va rápido",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Se pasa la noche mirándolo de reojo",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Baila pegadito con otra persona para que lo vea",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Cuánto tarda {nombre} en contestar un mensaje importante?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Al toque",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "A la tarde, con un \"perdón, recién lo veo\"",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "A los dos días, pero dio like a tu historia",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Nunca. Pero sigue viendo todas tus historias",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué haría {nombre} si se gana un viaje para dos?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Invita a quien más lo necesita",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Invita a su mejor amigo/a",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Lo evalúa como inversión antes de decidir",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Se va con otra persona y sube fotos para que todos se enteren",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué tan capaz es {nombre} de espiar el celular de su pareja?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Jamás, confía ciegamente",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Mira un poco de reojo",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Sabe el pin desde hace meses",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Tiene la ubicación en tiempo real y no dice nada",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "Si {nombre} organiza una cena, ¿qué pasa?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Todo impecable y a horario",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Se quema algo pero lo salva con humor",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Pide delivery y dice que cocinó",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Cancela a último momento y le echa la culpa al clima",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Cómo se vengaría {nombre} de alguien que lo traicionó?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Lo perdona y sigue",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Deja de saludarlo",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Lo deja en visto durante meses",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Espera años para devolverlo con intereses",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué haría {nombre} si su equipo pierde un partido clave?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Lo acepta con deportividad",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Se pone de mal humor un rato",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "No le habla a nadie hasta el lunes",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Busca culpables: el árbitro, el DT, y vos",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué haría {nombre} si te ve llorando en una fiesta?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Te abraza y se queda con vos",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Te trae agua y se va",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Te saca una foto \"para el recuerdo\"",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "La sube a historias con un \"te quiero amiga\"",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué tan capaz es {nombre} de decir que está a dieta y comerse todo?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Es disciplinado/a de verdad",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Pica un poquito \"solo para probar\"",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Pide \"una sola porción\" y repite tres veces",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Hace dieta de lunes a viernes; los fines de semana es otra persona",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Cómo reacciona {nombre} cuando alguien le gana en un juego de mesa?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Felicita sinceramente al ganador",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Pide revancha en el acto",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Dice que las reglas estaban mal explicadas",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Da vuelta el tablero, aunque sea con la mirada",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué haría {nombre} si se cruza con un amigo que le debe plata?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "No dice nada y lo deja pasar",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Se lo recuerda con humor",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Le tira una indirecta en las historias",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Lleva la cuenta con intereses desde hace años",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Qué tan capaz es {nombre} de cancelar un plan diez minutos antes?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Jamás, honra su palabra",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Solo si hay fuerza mayor",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Si ya se puso cómodo en el sillón, listo",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Es su deporte favorito",
+        "severidad": 10
+      }
+    ]
+  },
+  {
+    "texto": "¿Cómo se comporta {nombre} en un karaoke?",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "No canta ni loco/a",
+        "severidad": 0
+      },
+      {
+        "letra": "B",
+        "texto": "Canta solo si lo obligan",
+        "severidad": 3
+      },
+      {
+        "letra": "C",
+        "texto": "Agarra el micrófono y no lo suelta",
+        "severidad": 6
+      },
+      {
+        "letra": "D",
+        "texto": "Hace un show completo con coreografía y llora al final",
+        "severidad": 10
+      }
     ]
   }
 ]
