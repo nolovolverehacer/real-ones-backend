@@ -392,7 +392,7 @@ io.on('connection', (socket) => {
       if (!socketDestino) return;
       socketDestino.emit('nueva_ronda', {
         tipo: 'QUE_HARIA',
-        texto: pregunta.texto,
+        texto: pregunta.texto.replaceAll('{nombre}', objetivo.nombre),
         objetivo: { nombre: objetivo.nombre, avatar: objetivo.avatarSigno },
         opciones: pregunta.opciones,
         numero: sala.rondaActual,
